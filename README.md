@@ -47,9 +47,7 @@ Installation:
 
 1. Clone the repository:
 
-git clone https://github.com/demoh77/Web-Project.git
-
-cd '.\Web-Project\'
+git clone https://github.com/vanshika2723/Quick-Note-Application.git
 
 2. Create a virtual environment and activate it:
 
@@ -116,11 +114,6 @@ Input Validation
 - XSS protection through template escaping
 - CSRF tokens for all forms
 
-License
-This project is licensed under the MIT License - see the LICENSE file for details.
 
-Acknowledgments
-- Flask documentation and community
-- SQLAlchemy documentation
-- Flask-Login documentation
-- T. Ruscica, “GitHub - techwithtim/Flask-Web-App-Tutorial: Code for the note storing flask web app made during a YouTube video.,” GitHub, Jun. 15, 2021. https://github.com/techwithtim/Flask-Web-App-Tutorial 
+
+
